@@ -6,6 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Soundboard</title>
     <link rel="stylesheet" href="style/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
@@ -14,17 +17,72 @@
     <h1>Soundboard</h1>
 
     <div id="soundboard">
-        <div class="pad red" data-sound="storm">Storm</div>
-        <div class="pad blue" data-sound="birds">Birds</div>
-        <div class="pad green" data-sound="cat">Cat</div>
-        <div class="pad yellow" data-sound="dog">Dog</div>
-        <div class="pad purple" data-sound="doorbell">Doorbell</div>
-        <div class="pad orange" data-sound="honk">Honk</div>
-        <div class="pad pink" data-sound="explosion">Explosion</div>
-        <div class="pad cyan" data-sound="magic">Magic</div>
-        <div class="pad lime" data-sound="scream">Scream</div>
-        <div class="pad gray" data-sound="gong">Gong</div>
+        <div class="pad red" data-sound="storm" data-key="1">
+            <video class="bg-video" src="videos/storm.mp4" loop playsinline muted></video>
+            <span class="sound-name">Storm</span>
+            <span class="key-hint">1</span>
+        </div>
+        <div class="pad blue" data-sound="birds" data-key="2">
+            <video class="bg-video" src="videos/birds.mp4" loop playsinline muted></video>
+            <span class="sound-name">Birds</span>
+            <span class="key-hint">2</span>
+        </div>
+        <div class="pad green" data-sound="cat" data-key="3">
+            <video class="bg-video" src="videos/cat.mp4" loop playsinline muted></video>
+            <span class="sound-name">Cat</span>
+            <span class="key-hint">3</span>
+        </div>
+        <div class="pad yellow" data-sound="dog" data-key="4">
+            <video class="bg-video" src="videos/dog.mp4" loop playsinline muted></video>
+            <span class="sound-name">Dog</span>
+            <span class="key-hint">4</span>
+        </div>
+        <div class="pad purple" data-sound="doorbell" data-key="5">
+            <video class="bg-video" src="videos/doorbell.mp4" loop playsinline muted></video>
+            <span class="sound-name">Doorbell</span>
+            <span class="key-hint">5</span>
+        </div>
+        <div class="pad orange" data-sound="honk" data-key="6">
+            <video class="bg-video" src="videos/honk.mp4" loop playsinline muted></video>
+            <span class="sound-name">Honk</span>
+            <span class="key-hint">6</span>
+        </div>
+        <div class="pad pink" data-sound="explosion" data-key="7">
+            <video class="bg-video" src="videos/explosion.mp4" loop playsinline muted></video>
+            <span class="sound-name">Explosion</span>
+            <span class="key-hint">7</span>
+        </div>
+        <div class="pad cyan" data-sound="magic" data-key="8">
+            <video class="bg-video" src="videos/magic.mp4" loop playsinline muted></video>
+            <span class="sound-name">Magic</span>
+            <span class="key-hint">8</span>
+        </div>
+        <div class="pad lime" data-sound="scream" data-key="9">
+            <video class="bg-video" src="videos/scream.mp4" loop playsinline muted></video>
+            <span class="sound-name">Scream</span>
+            <span class="key-hint">9</span>
+        </div>
+        <div class="pad gray" data-sound="gong" data-key="0">
+            <video class="bg-video" src="videos/gong.mp4" loop playsinline muted></video>
+            <span class="sound-name">Gong</span>
+            <span class="key-hint">0</span>
+        </div>
     </div>
+
+    <div class="controls-container">
+        <div class="control-group">
+            <label for="volume">Master Volume</label>
+            <input type="range" id="volume" min="0" max="1" step="0.01" value="1">
+        </div>
+        <div class="control-group">
+            <label>
+                <input type="checkbox" id="loop"> Loop
+            </label>
+        </div>
+        <button id="stopAll" class="btn-danger">Stop All</button>
+    </div>
+
+    <hr>
 
     <script src="script.js"></script>
 </body>
